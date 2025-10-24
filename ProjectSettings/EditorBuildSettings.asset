@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 00a64645b781b7a42893a1b35c997ed2
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 25b86c9b03150ea4aae14a1a929ca6b7
+  - enabled: 1
+    path: Assets/Scenes/VillageScene.unity
+    guid: 25458a8f31a2f654f9f24bf9f8d0009f
+  - enabled: 1
+    path: Assets/Scenes/BayScene.unity
+    guid: 1a06f71043e15e9459ede694f09e1a4b
+  - enabled: 1
+    path: Assets/Scenes/RiverScene.unity
+    guid: 57f2fda179cd0ad4eb560cc88f6712f3
+  - enabled: 1
+    path: Assets/Scenes/Bridge.unity
+    guid: 033042cf7cc155a4b9dd486af5e7fdb5
+  - enabled: 1
+    path: Assets/Scenes/EndScene.unity
+    guid: e9e0f0ce63bbc2a4492cf60ba3ff628f
+  - enabled: 1
+    path: Assets/Scenes/loadScene.unity
+    guid: 1db7730a08fdce44d85c8b7e8524bbc8
+  - enabled: 1
+    path: Assets/Scenes/NewHistory.unity
+    guid: ae32519ebd550e241ac244e681d8675a
+  m_configObjects: {}

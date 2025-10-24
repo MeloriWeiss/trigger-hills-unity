@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ladder
+  - Pallet
+  - Points
+  - Energy
+  - Repair
+  - Weapon
+  - CanDestroy
+  - Mutant
+  - AnimPlay
+  - Points2
+  - Binoculars
+  - Axe
+  - Crowbar
+  - Hammer
+  - CanDestroyHammer
+  - CanDestroyAxe
+  - CanDestroyCrowbar
+  - LeaveScene
+  - Parasite
+  - Robot
+  - RobotTool
+  - RagdollComponents
+  - HammerRegenerate
+  - MutantDamageItem
+  - CanDestroyOverdrive
+  - Canvas
+  - PostProcessVolume
+  - HealingParticles
+  - Water
+  - Home
+  - RadioStation
+  - ElectricStation
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - PostProcessing
+  - Water
+  - UI
+  - Hands
+  - flashlight
+  - NonVisible
+  - PostProcessing
+  - NonPostProc
+  - Trigger
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
